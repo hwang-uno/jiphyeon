@@ -112,7 +112,7 @@ Jiphyeon은 세 개의 층으로 움직인다.
 
 ## 설치 (사용자)
 
-1. [Releases 페이지](https://github.com/dbsdud/jiphyeon/releases)에서 본인 플랫폼의 패키지를 받는다.
+1. [Releases 페이지](https://github.com/hwang-uno/jiphyeon/releases)에서 본인 플랫폼의 패키지를 받는다.
    - **macOS**: `Jiphyeon_<버전>_aarch64.dmg` (Apple Silicon) 또는 `..._x64.dmg` (Intel)
    - Windows/Linux 빌드는 v1.0 이후 제공 예정
 2. `.dmg`를 열고 `Jiphyeon.app`을 `Applications`로 드래그.
@@ -207,7 +207,7 @@ v1.0 MVP까지의 경로: [`docs/plans/v1.0-mvp-roadmap.md`](docs/plans/v1.0-mvp
 
 ## 후원
 
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/dbsdud?style=flat&logo=githubsponsors)](https://github.com/sponsors/dbsdud)
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/hwang-uno?style=flat&logo=githubsponsors)](https://github.com/sponsors/hwang-uno)
 
 ---
 
